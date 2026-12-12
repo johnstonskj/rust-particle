@@ -42,7 +42,7 @@ licenses:
 > limitations under the License.
 > ```
 
-See the enclosed file [LICENSE-Apache](https://github.com/johnstonskj/rust-particle/blob/main/LICENSE-Apache).
+See the enclosed file [LICENSE-Apache](./LICENSE-Apache).
 
 ### MIT
 
@@ -67,7 +67,7 @@ See the enclosed file [LICENSE-Apache](https://github.com/johnstonskj/rust-parti
 > SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 > ```
 
-See the enclosed file [LICENSE-MIT](https://github.com/johnstonskj/rust-particle/blob/main/LICENSE-MIT).
+See the enclosed file [LICENSE-MIT](./LICENSE-MIT).
 
 ### Contributions
 
