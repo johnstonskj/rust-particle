@@ -144,7 +144,8 @@ jobs:
       # so name the host target or the tests get compiled for those instead.
       - name: Run tarpaulin
         shell: bash
-        run: cargo tarpaulin --all-features --target "$(rustc -vV | sed -n 's/host: //p')" -- --test-threads 1
+        run: |
+          cargo tarpaulin --all-features --target "$(rustc -vV | sed -n 's/host: //p')" -- --test-threads 1
 
       - name: Upload to codecov.io
         uses: codecov/codecov-action@v7.1.1
