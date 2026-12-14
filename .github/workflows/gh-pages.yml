@@ -7,7 +7,7 @@ on:
     branches: [ main ]
 
 env:
-  BOOK_FOLDER: "rust-rfham.github.io"
+  BOOK_FOLDER: "book"
 
 jobs:
   build:
@@ -35,4 +35,4 @@ jobs:
         uses: JamesIves/github-pages-deploy-action@v4.9.0
         with:
           branch: gh-pages
-          folder: ${{ env.BOOK_FOLDER }}/mdbook
+          folder: ${{ env.BOOK_FOLDER }}/book
