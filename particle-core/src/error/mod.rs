@@ -1,5 +1,5 @@
 //!
-//! Povides this crate's [`Error`] and [`Result`] types as well as helper functions.
+//! Provides this crate's [`Error`] and [`Result`] types as well as helper functions.
 //!
 
 #[cfg(not(feature = "std"))]

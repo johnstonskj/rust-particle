@@ -140,8 +140,11 @@ jobs:
       - name: Install cargo-tarpaulin
         run: cargo install cargo-tarpaulin
 
+      # particle-traits/.cargo/config.toml builds for no_std targets by default,
+      # so name the host target or the tests get compiled for those instead.
       - name: Run tarpaulin
-        run: cargo tarpaulin --all-features -- --test-threads 1
+        shell: bash
+        run: cargo tarpaulin --all-features --target "$(rustc -vV | sed -n 's/host: //p')" -- --test-threads 1
 
       - name: Upload to codecov.io
         uses: codecov/codecov-action@v7.1.1

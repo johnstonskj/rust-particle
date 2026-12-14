@@ -131,7 +131,7 @@ pub trait HasValidator {
     type Validator: Validator<Subject = Self, Error = Self::Error>;
 
     ///
-    /// Return the curent validator instance.
+    /// Return the current validator instance.
     ///
     fn validator(&self) -> &Self::Validator;
 }
@@ -157,7 +157,7 @@ pub trait HasOptionalValidator {
     type Validator: Validator<Subject = Self, Error = Self::Error>;
 
     ///
-    /// Return the curent validator instance, or `None` if no validator is present.
+    /// Return the current validator instance, or `None` if no validator is present.
     ///
     fn validator(&self) -> Option<&Self::Validator>;
 }

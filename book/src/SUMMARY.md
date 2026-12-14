@@ -15,7 +15,7 @@
     - [Priorities](cat-priority.md)
     - [States](cat-state.md)
   - [Utilities](cat-utility.md)
-  - [Vaidation](cat-validation.md)
+  - [Validation](cat-validation.md)
   - [Values](cat-value.md)
 - [Crates](crates.md)
   - [particle (core)](crate-particle.md)

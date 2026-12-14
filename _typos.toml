@@ -1,0 +1,4 @@
+[default.extend-identifiers]
+# The `aci` (Amazon Common Identifier) module and `provide_aci` method.
+aci = "aci"
+provide_aci = "provide_aci"
