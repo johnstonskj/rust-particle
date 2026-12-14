@@ -1,5 +1,5 @@
 //!
-//! Povides property traits for structured error handling, errors codes, severites, and help URLs.
+//! Provides property traits for structured error handling, errors codes, severities, and help URLs.
 //!
 
 prelude!(rust_2024);

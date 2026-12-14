@@ -1,5 +1,5 @@
 //!
-//! Povides property traits for help-related metadata.
+//! Provides property traits for help-related metadata.
 //!
 
 prelude!(rust_2024);
